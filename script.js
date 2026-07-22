@@ -34,12 +34,13 @@ let selectedDate = new Date(a);
     
     if (selectedDate < d) {
     console.log(f, h2, j2);
-    document.write(f, h2, j2);
+    let result = document.getElementById("result");
+    result.innerHTML = `<h2> ${f + h2 + j2} </h2>`
 
     } else {
         console.log("error");
-        document.write("error");
-        
+        let result = document.getElementById("result");
+        result.innerHTML = "<h2>error</h2>"
     }
     
 })
