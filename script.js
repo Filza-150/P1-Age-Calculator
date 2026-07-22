@@ -1,30 +1,30 @@
-let b = document.getElementById('age_btn')
+let btn = document.getElementById('age_btn')
 
-b.addEventListener('click',()=>{
-let a = document.getElementById('fname').value
-const d = new Date();
+btn.addEventListener('click',()=>{
+let input1 = document.getElementById('fname').value
+const recentDate = new Date();
 
-let selectedDate = new Date(a);
-    console.log(a);
-    let year = d.getFullYear();
-    let month = d.getMonth();
+let selectedDate = new Date(input1);
+    console.log(input1);
+    let year = recentDate.getFullYear();
+    let month = recentDate.getMonth();
     let month2 = (month+1)
-    let date = d.getDate();
+    let date = recentDate.getDate();
     console.log(year, month2, date);
 
-    let e = a.slice(0,4)
-    // console.log(a);
+    let e = input1.slice(0,4)
+    // console.log(input1);
     console.log(e);
     let f = (year - e + " year")
     // console.log(f);
 
-    let g = a.slice(5,7)
+    let g = input1.slice(5,7)
     console.log(g);
     let h = (month2 - g)
     let h2 = (12- Math.abs(h) + " month");
     // console.log(Math.abs(h) + " month");
     
-    let i = a.slice(8,10)
+    let i = input1.slice(8,10)
     console.log(i);
     let j = (date - i)
     let j2 = (Math.abs(j) + " date");
@@ -32,7 +32,7 @@ let selectedDate = new Date(a);
     
     // console.log(f, h2, j2);
     
-    if (selectedDate < d) {
+    if (selectedDate < recentDate) {
     console.log(f, h2, j2);
     let result = document.getElementById("result");
     result.innerHTML = `<h2> ${f + h2 + j2} </h2>`
