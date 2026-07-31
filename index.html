@@ -4,13 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>age calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <label for="fname">user date of birth:
-    <input type="date" name="fname" id="fname" value="">
-    </label>
-    <button id="age_btn">Calculate Age</button>
+    <div class="container">
+        <h1>JavaScript 
+            <br>
+            <span>Age Calculator</span>
+        </h1>
+        <div class="form-btn">
+    <input type="date" name="fname" id="userDate" value="">
+    <button id="age_btn" onclick="calculateAge()">Calculate Age</button>
+    </div>
     <div id="result"></div>
-    <script src="script.js"></script>
+    </div>
+    <!-- <script src="script.js"></script> -->
+    <script src="script2.js"></script>
 </body>
 </html>

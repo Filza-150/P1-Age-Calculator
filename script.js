@@ -1,7 +1,7 @@
 let btn = document.getElementById('age_btn')
 
 btn.addEventListener('click',()=>{
-let input1 = document.getElementById('fname').value
+let input1 = document.getElementById('userDate').value
 const recentDate = new Date();
 
 let selectedDate = new Date(input1);
